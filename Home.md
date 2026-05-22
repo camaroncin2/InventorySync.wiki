@@ -12,7 +12,7 @@ Bienvenido a la wiki oficial de **InventorySync**, el mod de NeoForge que sincro
 | [Requisitos](https://github.com/camaroncin2/InventorySync/wiki/Requirements) | Qué necesitas antes de empezar |
 | [Instalación](https://github.com/camaroncin2/InventorySync/wiki/Instalation) | Instalar el mod y el plugin paso a paso |
 | [Configurar MongoDB](https://github.com/camaroncin2/InventorySync/wiki/Configurar%E2%80%90MongoDB) | Crear la base de datos y el usuario |
-| [Configurar el Mod (NeoForge)](Configurar-Mod) | El archivo `cretaniasync-server.toml` explicado |
+| [Configurar el Mod (https://github.com/camaroncin2/InventorySync/wiki/Config%E2%80%90Mod)](Configurar-Mod) | El archivo `cretaniasync-server.toml` explicado |
 | [Configurar el Plugin (Velocity)](Configurar-Plugin-Velocity) | Grupos de inventario entre servidores |
 | [Ejemplos de red](Ejemplos-de-red) | Configuraciones reales listas para copiar |
 | [Referencia completa](Referencia) | Todas las opciones con sus valores |
