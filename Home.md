@@ -8,7 +8,7 @@ Bienvenido a la wiki oficial de **InventorySync**, el mod de NeoForge que sincro
 
 | Página | Descripción |
 |--------|-------------|
-| [Cómo funciona](Como-funciona) | Explicación del sistema por dentro |
+| [Cómo funciona](https://github.com/camaroncin2/InventorySync/wiki/How-its-work) | Explicación del sistema por dentro |
 | [Requisitos](Requisitos) | Qué necesitas antes de empezar |
 | [Instalación](Instalacion) | Instalar el mod y el plugin paso a paso |
 | [Configurar MongoDB](Configurar-MongoDB) | Crear la base de datos y el usuario |
