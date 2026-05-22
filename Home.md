@@ -17,4 +17,4 @@ Bienvenido a la wiki oficial de **InventorySync**, el mod de NeoForge que sincro
 | [Ejemplos de red](Ejemplos-de-red) | Configuraciones reales listas para copiar |
 | [Referencia completa](Referencia) | Todas las opciones con sus valores |
 | [Solución de problemas](Solucion-de-problemas) | Errores comunes y cómo resolverlos |
-| [Comando /invsync](Comando-invsync) | Verificar el estado del mod en vivo |
+| [Comando /invsync](https://github.com/camaroncin2/InventorySync/wiki/Comando%E2%80%90invsync) | Verificar el estado del mod en vivo |
